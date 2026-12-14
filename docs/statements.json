@@ -1,0 +1,536 @@
+[
+  {
+    "env": "theorem",
+    "source": "Prime_Noise_v2/main.tex",
+    "start": 69,
+    "end": 77,
+    "labels": [
+      "th:main",
+      "eq:protect",
+      "eq:prefix",
+      "eq:primedensity"
+    ],
+    "caption": "Completion of an irreducible trace",
+    "refs": [
+      "eq:protect",
+      "eq:prefix"
+    ],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 2,
+    "number": "Theorem 1.1",
+    "sha256": "6df3f2d7ad7311383dc3c50d3fb2482fbb50bb7f46a793069c43a8d43aa8ba57"
+  },
+  {
+    "env": "corollary",
+    "source": "Prime_Noise_v2/main.tex",
+    "start": 93,
+    "end": 111,
+    "labels": [
+      "cor:marks",
+      "eq:marks"
+    ],
+    "caption": "Preserved marks",
+    "refs": [
+      "th:main"
+    ],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 2,
+    "number": "Corollary 1.2",
+    "sha256": "8b6da2cfa7c139ece822ce364b67946df625cadcc60517c5965ccf40bdbed37e"
+  },
+  {
+    "env": "lemma",
+    "source": "Prime_Noise_v2/main.tex",
+    "start": 166,
+    "end": 175,
+    "labels": [
+      "lem:reservoir",
+      "eq:reservoir"
+    ],
+    "caption": "Root-free reservoir: Jordan--Chebotarev and Mertens",
+    "refs": [
+      "th:main"
+    ],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 6,
+    "number": "Lemma 2.1",
+    "sha256": "429cc895db5b8591442b54076cfc577addd563ad37c8a9f60c299753df642989"
+  },
+  {
+    "env": "lemma",
+    "source": "Prime_Noise_v2/main.tex",
+    "start": 198,
+    "end": 208,
+    "labels": [
+      "lem:rates",
+      "eq:rateasym",
+      "eq:ratequad"
+    ],
+    "caption": "Rate budget",
+    "refs": [],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 6,
+    "number": "Lemma 2.2",
+    "sha256": "18b166c37b7884535b762730578af8daef4a3ead02800d275a449185df902beb"
+  },
+  {
+    "env": "lemma",
+    "source": "Prime_Noise_v2/main.tex",
+    "start": 240,
+    "end": 249,
+    "labels": [
+      "lem:fullmoments",
+      "eq:fullmoment",
+      "eq:fulloverlap",
+      "eq:fullinfluence"
+    ],
+    "caption": "Typical degree and influences",
+    "refs": [
+      "eq:fullmoment"
+    ],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 7,
+    "number": "Lemma 3.1",
+    "sha256": "f66c98bd61411d1938cc78397df4b2005182cde236da2c34b68a7b8d4a91fe1d"
+  },
+  {
+    "env": "lemma",
+    "source": "Prime_Noise_v2/main.tex",
+    "start": 306,
+    "end": 315,
+    "labels": [
+      "lem:weightedmoments",
+      "eq:weightedmoment",
+      "eq:weightedoverlap",
+      "eq:weightedinfluence"
+    ],
+    "caption": "Weighted moments",
+    "refs": [],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 9,
+    "number": "Lemma 3.2",
+    "sha256": "6cfeccc599cc5b2092a557a62a9b56c34aaf6bd953bb5f5c3a44ef7c6f2fa0c3"
+  },
+  {
+    "env": "lemma",
+    "source": "Prime_Noise_v2/main.tex",
+    "start": 340,
+    "end": 358,
+    "labels": [
+      "lem:monomials",
+      "eq:finitelemma"
+    ],
+    "caption": "Bias and variance of prime monomials",
+    "refs": [],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 10,
+    "number": "Lemma 4.1",
+    "sha256": "2ca2c1141a9a9821006451adaf649e39b1d150835ada4924f6c3e92c1568b9e5"
+  },
+  {
+    "env": "proposition",
+    "source": "Prime_Noise_v2/main.tex",
+    "start": 386,
+    "end": 412,
+    "labels": [
+      "prop:time",
+      "eq:timeass1",
+      "eq:timeass2",
+      "eq:timeprob",
+      "eq:timeas"
+    ],
+    "caption": "Temporal concentration after revealing small-prime paths",
+    "refs": [],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 11,
+    "number": "Proposition 4.2",
+    "sha256": "86615cc2b0fef628ae6d628a757dad56af0908ec64a5b9fdacb8585b319cca36"
+  },
+  {
+    "env": "theorem",
+    "source": "Prime_Noise_v2/main.tex",
+    "start": 462,
+    "end": 470,
+    "labels": [
+      "th:weighted",
+      "eq:weightedregularisation"
+    ],
+    "caption": "Affine regularisation against fixed bounded weights",
+    "refs": [
+      "eq:reservoir",
+      "eq:rates"
+    ],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 12,
+    "number": "Theorem 5.1",
+    "sha256": "85a01d827afc48228750d219db89d808ca85e80a9031d22453f6056e540aec0b"
+  },
+  {
+    "env": "proposition",
+    "source": "Prime_Noise_v2/main.tex",
+    "start": 503,
+    "end": 522,
+    "labels": [
+      "prop:cost",
+      "eq:costprime",
+      "eq:costintegers",
+      "eq:costharmonic"
+    ],
+    "caption": "Prime cost and integer disagreement",
+    "refs": [],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 13,
+    "number": "Proposition 5.2",
+    "sha256": "f43d553ae95728f2402c74afd10e0040d4ba50870bcbd68cfe5a0a48a3a4218c"
+  },
+  {
+    "env": "corollary",
+    "source": "Prime_Noise_v2/main.tex",
+    "start": 568,
+    "end": 575,
+    "labels": [
+      "cor:norms"
+    ],
+    "caption": "Sums of two squares",
+    "refs": [],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 15,
+    "number": "Corollary 5.3",
+    "sha256": "73814336d183370b0a24c535a026bfb1d317c66be13651e7174e90e4fe7069e5"
+  },
+  {
+    "env": "theorem",
+    "source": "Prime_Noise_v2/main.tex",
+    "start": 622,
+    "end": 632,
+    "labels": [
+      "th:channel",
+      "eq:channel"
+    ],
+    "caption": "Empirical channel with rational constants",
+    "refs": [
+      "eq:factorisation"
+    ],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 16,
+    "number": "Theorem 6.1",
+    "sha256": "875958a968cdc37a15b320357721c2c269a1ddbe4406dd187eaaac30c6f968b5"
+  },
+  {
+    "env": "theorem",
+    "source": "Prime_Noise_v2/main.tex",
+    "start": 661,
+    "end": 670,
+    "labels": [
+      "th:classification",
+      "eq:classification"
+    ],
+    "caption": "Square-compatible equidistribution",
+    "refs": [
+      "eq:factorisation"
+    ],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 17,
+    "number": "Theorem 6.2",
+    "sha256": "bce1d56d7865e6d9c0fdf83cf3b9eb1510fa5ea73f0d8d2136c1e7771613d607"
+  },
+  {
+    "env": "corollary",
+    "source": "Prime_Noise_v2/main.tex",
+    "start": 678,
+    "end": 684,
+    "labels": [
+      "cor:polynormal"
+    ],
+    "caption": "Normality along a polynomial",
+    "refs": [
+      "eq:classification"
+    ],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 17,
+    "number": "Corollary 6.3",
+    "sha256": "ad31991f08b9c7c9c3f528fdbcb3f637130a7e4f0e77cb66489cbc2856b25222"
+  },
+  {
+    "env": "proposition",
+    "source": "Prime_Noise_v2/main.tex",
+    "start": 698,
+    "end": 706,
+    "labels": [
+      "prop:paths",
+      "eq:pathcoupling"
+    ],
+    "caption": "Local path comparison, averaged over the clocks",
+    "refs": [],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 18,
+    "number": "Proposition 7.1",
+    "sha256": "1244e7940f85f617e83fb367f53f3b9d98fb612d3dc129635aaceeea3580c10e"
+  },
+  {
+    "env": "proposition",
+    "source": "Prime_Noise_v2/main.tex",
+    "start": 718,
+    "end": 738,
+    "labels": [
+      "prop:finitemarginals",
+      "eq:empiricalmarginal",
+      "eq:targetmarginal",
+      "eq:finitemarginals"
+    ],
+    "caption": "Empirical finite-time marginals",
+    "refs": [
+      "sec:moments"
+    ],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 18,
+    "number": "Proposition 7.2",
+    "sha256": "d3409b56814654703555f71938a4cd4ac483ef14a9c182a59c5c6c921e39cdd9"
+  },
+  {
+    "env": "proposition",
+    "source": "Prime_Noise_v2/main.tex",
+    "start": 831,
+    "end": 833,
+    "labels": [
+      "prop:several"
+    ],
+    "caption": "Completion from a common reservoir",
+    "refs": [
+      "th:main",
+      "cor:marks"
+    ],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 21,
+    "number": "Proposition 8.1",
+    "sha256": "8b1e902cd2d3d19563442963de33c0651c693eda8164d0aff83a9d1ad6fc13a9"
+  },
+  {
+    "env": "theorem",
+    "source": "Prime_Noise_v2/prime_pairs.tex",
+    "start": 31,
+    "end": 38,
+    "labels": [
+      "th:primepairs",
+      "eq:primepairs"
+    ],
+    "caption": "Separated tests on prime products",
+    "refs": [
+      "eq:cut",
+      "app:primemoments"
+    ],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 22,
+    "number": "Theorem 9.1",
+    "sha256": "b47fa5f65a43c295ef4ec20be3468bc7f4ea0616ab2d8e88ac09056d27004078"
+  },
+  {
+    "env": "theorem",
+    "source": "Prime_Noise_v2/bands.tex",
+    "start": 14,
+    "end": 23,
+    "labels": [
+      "th:bands",
+      "eq:bandtail"
+    ],
+    "caption": "Band width and exceptional sign sequences",
+    "refs": [],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 23,
+    "number": "Theorem 10.1",
+    "sha256": "bee6a4350c6e2923470629a3aa24ef59144d0fe61298ec2c22d372983bb33f39"
+  },
+  {
+    "env": "corollary",
+    "source": "Prime_Noise_v2/bands.tex",
+    "start": 29,
+    "end": 35,
+    "labels": [
+      "cor:protectedband"
+    ],
+    "caption": "A protected quadratic trace with separated tests",
+    "refs": [
+      "th:bands"
+    ],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 24,
+    "number": "Corollary 10.2",
+    "sha256": "cf70600062c890aaaea28951811188739c84e5d2d9a76fdb353e79162c493240"
+  },
+  {
+    "env": "theorem",
+    "source": "Prime_Noise_v2/critical_bit.tex",
+    "start": 27,
+    "end": 40,
+    "labels": [
+      "th:bit",
+      "eq:allbit",
+      "eq:belowbit"
+    ],
+    "caption": "Transmission of a fixed bias",
+    "refs": [],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 25,
+    "number": "Theorem 11.1",
+    "sha256": "09ac30ce3ad8a158aba69b9b4e21f4ca8eac83b7c6cad070ad08b50845e09c51"
+  },
+  {
+    "env": "lemma",
+    "source": "Prime_Noise_v2/critical_bit.tex",
+    "start": 59,
+    "end": 65,
+    "labels": [
+      "lem:damped"
+    ],
+    "caption": "Damping of the unread primes",
+    "refs": [],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 26,
+    "number": "Lemma 11.2",
+    "sha256": "94b81e7ea0693e1db1a87762358933bdf3ae7e7f5aeda3341b4c75c6564d1067"
+  },
+  {
+    "env": "theorem",
+    "source": "Prime_Noise_v2/near_twists.tex",
+    "start": 15,
+    "end": 32,
+    "labels": [
+      "th:twists",
+      "eq:taildistance"
+    ],
+    "caption": "Stability on the family of dilated boxes",
+    "refs": [],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 27,
+    "number": "Theorem 11.3",
+    "sha256": "63c26ec31e67dac5ab600facbd68758d752b6e4481c50cc3315baa9abb5e4992"
+  },
+  {
+    "env": "proposition",
+    "source": "Prime_Noise_v2/near_twists.tex",
+    "start": 36,
+    "end": 47,
+    "labels": [
+      "prop:localtwist"
+    ],
+    "caption": "A quantitative estimate on one box",
+    "refs": [],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 28,
+    "number": "Proposition 11.4",
+    "sha256": "77c401fd25f5589462359268b8c38d2e6e1a180acb3b03a6778955ecf701e6de"
+  },
+  {
+    "env": "proposition",
+    "source": "Prime_Noise_v2/near_twists.tex",
+    "start": 58,
+    "end": 67,
+    "labels": [
+      "prop:mobius"
+    ],
+    "caption": "Transfer to squarefree cofactors",
+    "refs": [
+      "th:twists"
+    ],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 28,
+    "number": "Proposition 11.5",
+    "sha256": "17b6a956bc39c61ca5ea198dfd2a4292536eaea96501beb1c2a10d1932160da2"
+  },
+  {
+    "env": "theorem",
+    "source": "Prime_Noise_v2/periodic_observations.tex",
+    "start": 21,
+    "end": 28,
+    "labels": [
+      "th:periodic",
+      "eq:periodrange"
+    ],
+    "caption": "A sharp range for periodic tests",
+    "refs": [],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 29,
+    "number": "Theorem 12.1",
+    "sha256": "9985d2430b8f1406752a6aa36dd508f1cc1b071ef2342cf2fead57b4c5b198ce"
+  },
+  {
+    "env": "proposition",
+    "source": "Prime_Noise_v2/periodic_observations.tex",
+    "start": 71,
+    "end": 74,
+    "labels": [
+      "prop:wordperiod"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 30,
+    "number": "Proposition 12.2",
+    "sha256": "dd797fb8e2da83cb76af468d4021a2a53371dc62a6cd6d77f5c08fe02e49b8ae"
+  },
+  {
+    "env": "theorem",
+    "source": "Prime_Noise_v2/fluctuations.tex",
+    "start": 11,
+    "end": 33,
+    "labels": [
+      "th:fluctprotocol",
+      "eq:rarefluct",
+      "eq:gaussproj"
+    ],
+    "caption": "Rare and Gaussian fluctuations",
+    "refs": [],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 31,
+    "number": "Theorem 12.3",
+    "sha256": "d1c39e7e21fa983095896a300b23310dbcdf3f787caa1cdecf2b9e23c4f29716"
+  },
+  {
+    "env": "corollary",
+    "source": "Prime_Noise_v2/fluctuations.tex",
+    "start": 37,
+    "end": 50,
+    "labels": [
+      "cor:paired",
+      "eq:pairedratio"
+    ],
+    "caption": "Recovering the signed mean from two draws",
+    "refs": [
+      "eq:pairedratio"
+    ],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 32,
+    "number": "Corollary 12.4",
+    "sha256": "7bea23d1b801efc82ed390c14ff036653b86bf99978918d1c72943f157eff959"
+  },
+  {
+    "env": "lemma",
+    "source": "Prime_Noise_v2/prime_moments.tex",
+    "start": 4,
+    "end": 8,
+    "labels": [
+      "lem:primecolumn"
+    ],
+    "caption": "Divisibility at a prime centre",
+    "refs": [],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 33,
+    "number": "Lemma A.1",
+    "sha256": "006a7d3e20762c4ba6312faa73d1cbbd1dab64a0c46107ed869bd0a315b704f4"
+  },
+  {
+    "env": "lemma",
+    "source": "Prime_Noise_v2/divisor_proofs.tex",
+    "start": 4,
+    "end": 10,
+    "labels": [
+      "lem:projections"
+    ],
+    "caption": "The two cofactor projections",
+    "refs": [],
+    "pdf": "Prime_Noise_v2.pdf",
+    "page": 36,
+    "number": "Lemma C.1",
+    "sha256": "13fe95d477e481354506acdb0752e06e91beeb7952ae828bbd132882afdf5aca"
+  }
+]

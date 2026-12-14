@@ -1,0 +1,25 @@
+{
+  "id": 24586581,
+  "title": "Prime noise, polynomial observations and trace-preserving completion of multiplicative functions",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.24586581",
+  "conceptdoi": "10.5281/zenodo.22959768",
+  "publication_date": "2026-11-27",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "Prime_Noise_v2_sources.zip",
+      "url": "https://zenodo.org/api/records/24586581/files/Prime_Noise_v2_sources.zip/content",
+      "size": 80016,
+      "checksum": "md5:cc427e27502a65031625ab9268f357eb",
+      "sha256": "34eabef3a277f8f28b12c0834a9b3c42253504223853fde6165a8ce5e62bcb06"
+    },
+    {
+      "filename": "Prime_Noise_v2.pdf",
+      "url": "https://zenodo.org/api/records/24586581/files/Prime_Noise_v2.pdf/content",
+      "size": 582361,
+      "checksum": "md5:bb9215e7e74b2a4238da5c80840ae7ba",
+      "sha256": "7b3321d8998bed3442a093a2b9d242a8d7748cd07c2f98acc881180cb8bd82e0"
+    }
+  ]
+}
