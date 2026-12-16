@@ -1,0 +1,236 @@
+{
+  "PrimeNoise.bad": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "def"
+  },
+  "PrimeNoise.bad_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "theorem"
+  },
+  "PrimeNoise.bias": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "theorem"
+  },
+  "PrimeNoise.cost_of_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "theorem"
+  },
+  "PrimeNoise.covariance_estimates": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "theorem"
+  },
+  "PrimeNoise.degree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "def"
+  },
+  "PrimeNoise.degree_difference": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "theorem"
+  },
+  "PrimeNoise.degree_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "theorem"
+  },
+  "PrimeNoise.deviation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "def"
+  },
+  "PrimeNoise.exception_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "theorem"
+  },
+  "PrimeNoise.exceptional": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "def"
+  },
+  "PrimeNoise.exp_bias": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "theorem"
+  },
+  "PrimeNoise.exp_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "theorem"
+  },
+  "PrimeNoise.mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "def"
+  },
+  "PrimeNoise.monomial": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "def"
+  },
+  "PrimeNoise.monomial_L2": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "theorem"
+  },
+  "PrimeNoise.monomial_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "theorem"
+  },
+  "PrimeNoise.monomial_covariance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "theorem"
+  },
+  "PrimeNoise.monomial_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "theorem"
+  },
+  "PrimeNoise.monomial_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "theorem"
+  },
+  "PrimeNoise.overlap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "def"
+  },
+  "PrimeNoise.poisson_sign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "theorem"
+  },
+  "PrimeNoise.sample": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "def"
+  },
+  "PrimeNoise.sample_expectation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "theorem"
+  },
+  "PrimeNoise.sample_variance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "theorem"
+  },
+  "PrimeNoise.variance_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "PrimeNoise.lean",
+    "kind": "theorem"
+  }
+}

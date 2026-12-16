@@ -1,0 +1,18 @@
+{
+  "paper": 24586581,
+  "entry": "Lemma 4.1",
+  "tex": "Prime_Noise_v2/main.tex",
+  "start": 340,
+  "end": 358,
+  "statement_sha256": "2ca2c1141a9a9821006451adaf649e39b1d150835ada4924f6c3e92c1568b9e5",
+  "status": "strengthened",
+  "declarations": [
+    "PrimeNoise.poisson_sign",
+    "PrimeNoise.monomial_mean",
+    "PrimeNoise.monomial_covariance",
+    "PrimeNoise.exp_gap",
+    "PrimeNoise.bias",
+    "PrimeNoise.variance_bound",
+    "PrimeNoise.monomial_bounds"
+  ]
+}
